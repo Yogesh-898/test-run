@@ -1,0 +1,9 @@
+streamlit>=1.55
+plotly>=5.18
+numpy
+pillow
+pdfplumber
+pytesseract
+reportlab
+matplotlib
+requests>=2.31
